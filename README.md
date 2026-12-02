@@ -2,15 +2,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docker/brand/logo.svg">
     <source media="(prefers-color-scheme: light)" srcset="docker/brand/logo-dark.svg">
-    <img alt="Xibo Logo" src="docker/brand/logo-dark.svg" width="300">
+    <img alt="Fluke Logo" src="docker/brand/logo-dark.svg" width="300">
   </picture>
 </a>
 
-[![Github All Releases](https://img.shields.io/github/downloads/xibosignage/xibo-cms/total.svg)]()
+[![Github All Releases](https://img.shields.io/github/downloads/Flukesignage/Fluke-cms/total.svg)]()
 
 
-## About Xibo
-Xibo is a powerful Open Source Digital Signage platform with a web content management system and Windows display player
+## About Fluke
+Fluke is a powerful Open Source Digital Signage platform with a web content management system and Windows display player
 software. We have commercial player options for Android, LG webOS and Samsung Tizen, as well as CMS hosting and support.
 
 See [https://flukeinfotech.com](https://flukeinfotech.com) for more information.
@@ -20,23 +20,23 @@ digital signage network, or single screen, open source and free to use.
 
 ## Licence
 
-[![Licence](https://img.shields.io/github/license/xibosignage/xibo-cms)]()
+[![Licence](https://img.shields.io/github/license/Flukesignage/Fluke-cms)]()
 
-Copyright (C) 2006-2026 Xibo Signage Ltd and Contributors.
+Copyright (C) 2006-2026 Fluke Signage Ltd and Contributors.
 
-Xibo is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
+Fluke is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public
 License as published by the Free Software Foundation, either version 3 of the License, or any later version.
 
-Xibo is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty
+Fluke is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty
 of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Affero General Public License for more details.
 
-You should have received a copy of the GNU Affero General Public License along with Xibo. 
+You should have received a copy of the GNU Affero General Public License along with Fluke. 
 If not, see <http://www.gnu.org/licenses/>.
 
 
 # Installation
 
-Xibo can be deployed on our [Cloud](https://flukeinfotech.com/pricing) or self-hosted. Docker is the only supported way
+Fluke can be deployed on our [Cloud](https://flukeinfotech.com/pricing) or self-hosted. Docker is the only supported way
 to self-host the CMS. Installations without Docker are community-supported only, see
 [MANUAL_INSTALL.md](MANUAL_INSTALL.md) for some basic pointers.
 
@@ -48,13 +48,13 @@ to self-host the CMS. Installations without Docker are community-supported only,
 
 ## Install
 
-1. Download the `xibo-docker-<version>.tar.gz` (or `.zip`) bundle from the latest
-   [release](https://github.com/xibosignage/xibo-cms/releases/latest) and extract it into the folder you want to run
+1. Download the `Fluke-docker-<version>.tar.gz` (or `.zip`) bundle from the latest
+   [release](https://github.com/Flukesignage/Fluke-cms/releases/latest) and extract it into the folder you want to run
    the CMS from. The bundle contains `docker-compose.yml` with the CMS image pinned to that release, `.env.template`
    and a short `INSTALL.md`.
 
    You can use `docker-compose.yml` from this repository instead. It always tracks the latest stable release
-   (`ghcr.io/xibosignage/xibo-cms:stable`), so each `docker compose pull` can upgrade you without warning. We recommend
+   (`ghcr.io/Flukesignage/Fluke-cms:stable`), so each `docker compose pull` can upgrade you without warning. We recommend
    the release bundle.
 
 2. Copy `.env.template` to `.env` and edit it. At a minimum set:
@@ -71,7 +71,7 @@ to self-host the CMS. Installations without Docker are community-supported only,
 
 4. Open `http://localhost` (or your server's address) and log in with:
 
-   U: `xibo_admin`
+   U: `Fluke_admin`
    P: `password`
 
    Change this password straight away.
@@ -121,15 +121,15 @@ Everything the CMS stores is kept in the `shared` folder next to `docker-compose
 The CMS takes a database backup and then upgrades the database automatically. It is unavailable for a few minutes
 while this happens.
 
-## Migrating from xibo-docker
+## Migrating from Fluke-docker
 
-Older installations used the separate `xibo-docker` repository and its release archive. That repository has been
+Older installations used the separate `Fluke-docker` repository and its release archive. That repository has been
 retired, and its files have been replaced by the `docker-compose.yml` and `.env.template` here. Your `shared` folder
 and its data carry over.
 
-Before you start, check that your current installation is on xibo-docker 4.5.x or later, which already runs MySQL 8.4.
+Before you start, check that your current installation is on Fluke-docker 4.5.x or later, which already runs MySQL 8.4.
 The new `docker-compose.yml` uses MySQL 8.4, which can't upgrade a database last run by MySQL 5.7 directly. If you're on
-an older release, upgrade it with the xibo-docker archive for 4.5.x first, then come back to this guide.
+an older release, upgrade it with the Fluke-docker archive for 4.5.x first, then come back to this guide.
 
 To migrate:
 
@@ -141,7 +141,7 @@ To migrate:
    ```
 
    If you've already extracted the new files, stop the old containers by project name instead. That's the folder
-   name in lower case, for example `docker compose -p xibo-docker down`. Run `docker ps` to check.
+   name in lower case, for example `docker compose -p Fluke-docker down`. Run `docker ps` to check.
 
 2. Download the bundle for the release you're upgrading to and extract it into the same folder. Keep `shared` and
    `config.env`.
@@ -163,19 +163,19 @@ To migrate:
 ## Running without Docker Compose
 
 If you have your own Docker environment you can run the containers without Docker Compose. You are then responsible
-for pulling the images, starting them with equivalent configuration and installing Xibo. Use `docker-compose.yml` as
+for pulling the images, starting them with equivalent configuration and installing Fluke. Use `docker-compose.yml` as
 a reference.
 
 
 # Developing
 
-**The development environment is not suitable for a production installation.** If you intend to fork Xibo and make
+**The development environment is not suitable for a production installation.** If you intend to fork Fluke and make
 code changes, see [DEVELOPING.md](DEVELOPING.md) for how to set up a development environment.
 
 
 # Contributing
 This repository is a mirror of our development repository, so we can't accept pull requests here. Please report bugs
-and suggestions on the [Xibo Community Forum](https://community.xibo.org.uk/c/dev).
+and suggestions on the [Fluke Community Forum](https://community.Fluke.org.uk/c/dev).
 
 # Sponsorship
 We've built commercial products and services on top of our open source project. If you want to support our work the
@@ -183,6 +183,6 @@ best way is to [become a customer](https://flukeinfotech.com/pricing). We're com
 source either way!
 
 # Reporting Problems
-Support requests can be reported on the [Xibo Community Forum](https://community.xibo.org.uk/c/dev). Verified, 
+Support requests can be reported on the [Fluke Community Forum](https://community.Fluke.org.uk/c/dev). Verified, 
 re-producable bugs with this repository can be reported in 
-the [Xibo parent repository](https://github.com/xibosignage/xibo/issues).
+the [Fluke parent repository](https://github.com/Flukesignage/Fluke/issues).
