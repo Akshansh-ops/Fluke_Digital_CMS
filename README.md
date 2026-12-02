@@ -1,11 +1,3 @@
-<a href="https://flukeinfotech.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docker/brand/logo.svg">
-    <source media="(prefers-color-scheme: light)" srcset="docker/brand/logo-dark.svg">
-    <img alt="Fluke Logo" src="docker/brand/logo-dark.svg" width="300">
-  </picture>
-</a>
-
 [![Github All Releases](https://img.shields.io/github/downloads/Flukesignage/Fluke-cms/total.svg)]()
 
 
