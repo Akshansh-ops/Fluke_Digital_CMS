@@ -1,4 +1,4 @@
-<a href="https://xibosignage.com">
+<a href="https://flukeinfotech.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docker/brand/logo.svg">
     <source media="(prefers-color-scheme: light)" srcset="docker/brand/logo-dark.svg">
@@ -13,7 +13,7 @@
 Xibo is a powerful Open Source Digital Signage platform with a web content management system and Windows display player
 software. We have commercial player options for Android, LG webOS and Samsung Tizen, as well as CMS hosting and support.
 
-See [https://xibosignage.com](https://xibosignage.com) for more information.
+See [https://flukeinfotech.com](https://flukeinfotech.com) for more information.
 
 Our first open source release 1.0.0-rc1 landed in 2009, and we're committed to keeping everything you need to run a
 digital signage network, or single screen, open source and free to use.
@@ -36,7 +36,7 @@ If not, see <http://www.gnu.org/licenses/>.
 
 # Installation
 
-Xibo can be deployed on our [Cloud](https://xibosignage.com/pricing) or self-hosted. Docker is the only supported way
+Xibo can be deployed on our [Cloud](https://flukeinfotech.com/pricing) or self-hosted. Docker is the only supported way
 to self-host the CMS. Installations without Docker are community-supported only, see
 [MANUAL_INSTALL.md](MANUAL_INSTALL.md) for some basic pointers.
 
@@ -179,7 +179,7 @@ and suggestions on the [Xibo Community Forum](https://community.xibo.org.uk/c/de
 
 # Sponsorship
 We've built commercial products and services on top of our open source project. If you want to support our work the
-best way is to [become a customer](https://xibosignage.com/pricing). We're committed to keeping our project open
+best way is to [become a customer](https://flukeinfotech.com/pricing). We're committed to keeping our project open
 source either way!
 
 # Reporting Problems
