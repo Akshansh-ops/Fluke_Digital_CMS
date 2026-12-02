@@ -1,4 +1,4 @@
-# Xibo CMS — Semgrep security rules.
+# Fluke CMS — Semgrep security rules.
 #
 # Run locally with:
 #   semgrep --config .semgrep/rules.yml lib/ web/
@@ -25,14 +25,14 @@ rules:
   # MongoDB's `MongoDB\Client` is allowed — it's a database driver, not
   # an HTTP client. The file-level exclude below permits its single use.
   #
-  - id: xibo-raw-guzzle-client
+  - id: Fluke-raw-guzzle-client
     languages: [php]
     severity: ERROR
     message: |
       Direct construction of GuzzleHttp\Client is forbidden — it bypasses
       SsrfProtectionMiddleware. Use:
 
-          use Xibo\Helper\Guzzle\SafeClient;
+          use Fluke\Helper\Guzzle\SafeClient;
           $client = SafeClient::getSafeClient($options);
 
       See lib/Helper/Guzzle/SafeClient.php and lib/Helper/Guzzle/SsrfProtectionMiddleware.php.
